@@ -1,0 +1,9 @@
+M;25;M Fathan Qeis;Teknik Elektro
+K;25;Alpro;3;100.0;90.0;94.0
+K;25;Kalkulus;3;100.0;100.0;100.0
+M;24;Haikal Zidan;Teknik Elektro
+K;24;Alpro;3;90.0;60.0;85.0
+M;26;Hendarman;Teknik Elektro
+K;26;Alpro;3;90.0;80.0;80.0
+M;27;Fitriana Oktaviani;Teknik Elektro
+K;27;Alpro;3;90.0;80.0;100.0
